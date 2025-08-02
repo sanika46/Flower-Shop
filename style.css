@@ -1,0 +1,18 @@
+/* css/style.css */
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+header {
+  background-image: url('../images/bouquet1.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-shadow: 1px 1px 3px black;
+}
+
